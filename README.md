@@ -1,16 +1,37 @@
-## Hi there 👋
+# 👋 Hi, I'm Zijad Lejlić
 
-<!--
-**ZijadLejlic/ZijadLejlic** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 💻 Full-stack Developer in Training
 
-Here are some ideas to get you started:
+Building cool stuff with **Java**, **JavaScript**, and a lot of caffeine ☕
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Tech Stack
+- **Backend:** Java, PostgreSQL (learning Spring Boot)
+- **Frontend:** HTML5, CSS3, JavaScript (Vanilla)
+- **Tools:** Git, GitHub, VS Code, IntelliJ
+
+## 🔥 Current & Past Projects
+
+### 🚗 AutoProjekt (WIP)
+Full-stack application - Java backend + JavaScript frontend + PostgreSQL
+> ⚠️ *Work in progress - learning by building*
+
+### 🎨 Creative Agency Website
+Modern landing page with video backgrounds and CSS animations
+> ✅ *Completed - frontend practice*
+
+
+## 📊 GitHub Stats
+![Zijad's GitHub stats](https://github-readme-stats.vercel.app/api?username=ZijadLejlic&show_icons=true&theme=dark)
+
+## 🎯 Currently Learning
+- Spring Boot
+- REST APIs
+- Database design with PostgreSQL
+- Connecting frontend to backend
+
+## 📫 Connect with me
+[![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ZijadLejlic)
+
+---
+
+*"It's not a bug, it's an undocumented feature"* 😄
